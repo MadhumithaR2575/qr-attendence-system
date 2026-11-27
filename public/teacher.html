@@ -27,6 +27,16 @@
     <button id="start-btn" disabled>Start Session</button>
   </div>
 
+  <div class="card" id="join-card">
+    <h3>Show QR for a running session</h3>
+    <p style="font-size:13px;color:#666;margin-top:0;">
+      Started a session on your phone? Open this page on your laptop and tap
+      "Show QR here" to display the code on the bigger screen.
+    </p>
+    <div id="active-list"></div>
+    <button class="secondary" id="refresh-sessions-btn">Refresh list</button>
+  </div>
+
   <div class="card qr-wrap" id="qr-card" style="display:none;">
     <h3 id="session-title"></h3>
     <img id="qr-image" alt="QR code" />
